@@ -1,0 +1,29 @@
+body{
+    background-color: #2a166b;
+}
+
+.start{
+    font-size: 350%;
+    background-color: lime;
+    position: absolute;
+    left: 30%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.stop{
+    font-size: 350%;
+    background-color: red;
+    position: absolute;
+    left: 70%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.result{
+    font-size: 1050%;
+    position: absolute;
+    left: 50%;
+    top: 20%;
+    transform: translate(-50%, -50%);
+}
